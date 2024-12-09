@@ -1,0 +1,1 @@
+http://192.168.1.69/setconf.htm?lectionary=2&hh=18&mm=4&ss=48&day=24&mon=12&year=2018&timezone=0&dstoffset=1&dststartmonth=3&dststartday=30&dststarthour=1&dstendmonth=10&dstendday=27&dstendhour=1&contrast=2

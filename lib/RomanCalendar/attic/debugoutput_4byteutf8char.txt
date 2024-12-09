@@ -1,0 +1,471 @@
+char at pos 27 = cutf8 charLen = 1
+substring iscDrawCharAt() codepoint=99
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 28 = ⸮utf8 charLen = 4
+substring is𠀃blockIndex = 32, blockIndex.startchar = 505, blockIndex.endchar = 131075, codepoint = 1073685326
+blockIndex = 593, blockIndex.startchar = 609, blockIndex.endchar = 131075, codepoint = 97
+blockIndex = 710, blockIndex.startchar = 732, blockIndex.endchar = 131075, codepoint = 90
+blockIndex = 913, blockIndex.startchar = 1105, blockIndex.endchar = 131075, codepoint = 90
+blockIndex = 8208, blockIndex.startchar = 8251, blockIndex.endchar = 131075, codepoint = 91
+blockIndex = 8364, blockIndex.startchar = 8364, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8451, blockIndex.startchar = 8601, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8712, blockIndex.startchar = 8895, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8978, blockIndex.startchar = 8978, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 9312, blockIndex.startchar = 9371, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 9472, blockIndex.startchar = 9794, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 11905, blockIndex.startchar = 11978, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 12272, blockIndex.startchar = 12585, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 12832, blockIndex.startchar = 12849, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 12963, blockIndex.startchar = 12963, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 13198, blockIndex.startchar = 40891, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 59244, blockIndex.startchar = 59492, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 63788, blockIndex.startchar = 63893, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 63975, blockIndex.startchar = 64041, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65072, blockIndex.startchar = 65131, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65281, blockIndex.startchar = 65374, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65504, blockIndex.startchar = 65509, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 160620, blockIndex.startchar = 178205, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 178360, blockIndex.startchar = 178361, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 178887, blockIndex.startchar = 178888, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179039, blockIndex.startchar = 179076, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179227, blockIndex.startchar = 179228, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179575, blockIndex.startchar = 179591, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179703, blockIndex.startchar = 179753, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180265, blockIndex.startchar = 180266, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180393, blockIndex.startchar = 180426, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180693, blockIndex.startchar = 180729, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180860, blockIndex.startchar = 180900, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181015, blockIndex.startchar = 181092, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181384, blockIndex.startchar = 181399, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181570, blockIndex.startchar = 181570, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181779, blockIndex.startchar = 181835, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182060, blockIndex.startchar = 182063, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182175, blockIndex.startchar = 182269, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182489, blockIndex.startchar = 182557, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182786, blockIndex.startchar = 182798, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182909, blockIndex.startchar = 182953, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183081, blockIndex.startchar = 183246, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183382, blockIndex.startchar = 183391, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183541, blockIndex.startchar = 183562, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183691, blockIndex.startchar = 183850, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183932, blockIndex.startchar = 183955, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 194564, blockIndex.startchar = 195060, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 917505, blockIndex.startchar = 917631, blockIndex.endchar = 131075, codepoint = 96
+block not found, _FontHeader.numlookupblocks = 49, codepoint=20003
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 32 = dutf8 charLen = 1
+substring isdDrawCharAt() codepoint=100
+.DrawTextAt() text is [Abcdef 於是地 a𠀁b𠀂c𠀃d]
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 0 = Autf8 charLen = 1
+substring isADrawCharAt() codepoint=65
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 1 = butf8 charLen = 1
+substring isbDrawCharAt() codepoint=98
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 2 = cutf8 charLen = 1
+substring iscDrawCharAt() codepoint=99
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 3 = dutf8 charLen = 1
+substring isdDrawCharAt() codepoint=100
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 4 = eutf8 charLen = 1
+substring iseDrawCharAt() codepoint=101
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 5 = futf8 charLen = 1
+substring isfDrawCharAt() codepoint=102
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 6 =  utf8 charLen = 1
+substring is DrawCharAt() codepoint=32
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 7 = ⸮utf8 charLen = 3
+substring is於DrawCharAt() codepoint=26044
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 10 = ⸮utf8 charLen = 3
+substring is是DrawCharAt() codepoint=26159
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 13 = ⸮utf8 charLen = 3
+substring is地DrawCharAt() codepoint=22320
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 16 =  utf8 charLen = 1
+substring is DrawCharAt() codepoint=32
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 17 = autf8 charLen = 1
+substring isaDrawCharAt() codepoint=97
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 18 = ⸮utf8 charLen = 4
+substring is𠀁blockIndex = 32, blockIndex.startchar = 505, blockIndex.endchar = 131073, codepoint = 1073685326
+blockIndex = 593, blockIndex.startchar = 609, blockIndex.endchar = 131073, codepoint = 97
+blockIndex = 710, blockIndex.startchar = 732, blockIndex.endchar = 131073, codepoint = 90
+blockIndex = 913, blockIndex.startchar = 1105, blockIndex.endchar = 131073, codepoint = 90
+blockIndex = 8208, blockIndex.startchar = 8251, blockIndex.endchar = 131073, codepoint = 91
+blockIndex = 8364, blockIndex.startchar = 8364, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 8451, blockIndex.startchar = 8601, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 8712, blockIndex.startchar = 8895, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 8978, blockIndex.startchar = 8978, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 9312, blockIndex.startchar = 9371, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 9472, blockIndex.startchar = 9794, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 11905, blockIndex.startchar = 11978, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 12272, blockIndex.startchar = 12585, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 12832, blockIndex.startchar = 12849, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 12963, blockIndex.startchar = 12963, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 13198, blockIndex.startchar = 40891, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 59244, blockIndex.startchar = 59492, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 63788, blockIndex.startchar = 63893, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 63975, blockIndex.startchar = 64041, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 65072, blockIndex.startchar = 65131, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 65281, blockIndex.startchar = 65374, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 65504, blockIndex.startchar = 65509, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 160620, blockIndex.startchar = 178205, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 178360, blockIndex.startchar = 178361, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 178887, blockIndex.startchar = 178888, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179039, blockIndex.startchar = 179076, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179227, blockIndex.startchar = 179228, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179575, blockIndex.startchar = 179591, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179703, blockIndex.startchar = 179753, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180265, blockIndex.startchar = 180266, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180393, blockIndex.startchar = 180426, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180693, blockIndex.startchar = 180729, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180860, blockIndex.startchar = 180900, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181015, blockIndex.startchar = 181092, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181384, blockIndex.startchar = 181399, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181570, blockIndex.startchar = 181570, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181779, blockIndex.startchar = 181835, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182060, blockIndex.startchar = 182063, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182175, blockIndex.startchar = 182269, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182489, blockIndex.startchar = 182557, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182786, blockIndex.startchar = 182798, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182909, blockIndex.startchar = 182953, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183081, blockIndex.startchar = 183246, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183382, blockIndex.startchar = 183391, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183541, blockIndex.startchar = 183562, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183691, blockIndex.startchar = 183850, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183932, blockIndex.startchar = 183955, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 194564, blockIndex.startchar = 195060, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 917505, blockIndex.startchar = 917631, blockIndex.endchar = 131073, codepoint = 96
+block not found, _FontHeader.numlookupblocks = 49, codepoint=20001
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 22 = butf8 charLen = 1
+substring isbDrawCharAt() codepoint=98
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 23 = ⸮utf8 charLen = 4
+substring is𠀂blockIndex = 32, blockIndex.startchar = 505, blockIndex.endchar = 131074, codepoint = 1073685326
+blockIndex = 593, blockIndex.startchar = 609, blockIndex.endchar = 131074, codepoint = 97
+blockIndex = 710, blockIndex.startchar = 732, blockIndex.endchar = 131074, codepoint = 90
+blockIndex = 913, blockIndex.startchar = 1105, blockIndex.endchar = 131074, codepoint = 90
+blockIndex = 8208, blockIndex.startchar = 8251, blockIndex.endchar = 131074, codepoint = 91
+blockIndex = 8364, blockIndex.startchar = 8364, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 8451, blockIndex.startchar = 8601, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 8712, blockIndex.startchar = 8895, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 8978, blockIndex.startchar = 8978, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 9312, blockIndex.startchar = 9371, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 9472, blockIndex.startchar = 9794, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 11905, blockIndex.startchar = 11978, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 12272, blockIndex.startchar = 12585, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 12832, blockIndex.startchar = 12849, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 12963, blockIndex.startchar = 12963, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 13198, blockIndex.startchar = 40891, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 59244, blockIndex.startchar = 59492, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 63788, blockIndex.startchar = 63893, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 63975, blockIndex.startchar = 64041, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 65072, blockIndex.startchar = 65131, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 65281, blockIndex.startchar = 65374, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 65504, blockIndex.startchar = 65509, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 160620, blockIndex.startchar = 178205, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 178360, blockIndex.startchar = 178361, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 178887, blockIndex.startchar = 178888, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179039, blockIndex.startchar = 179076, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179227, blockIndex.startchar = 179228, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179575, blockIndex.startchar = 179591, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179703, blockIndex.startchar = 179753, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180265, blockIndex.startchar = 180266, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180393, blockIndex.startchar = 180426, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180693, blockIndex.startchar = 180729, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180860, blockIndex.startchar = 180900, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181015, blockIndex.startchar = 181092, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181384, blockIndex.startchar = 181399, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181570, blockIndex.startchar = 181570, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181779, blockIndex.startchar = 181835, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182060, blockIndex.startchar = 182063, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182175, blockIndex.startchar = 182269, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182489, blockIndex.startchar = 182557, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182786, blockIndex.startchar = 182798, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182909, blockIndex.startchar = 182953, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183081, blockIndex.startchar = 183246, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183382, blockIndex.startchar = 183391, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183541, blockIndex.startchar = 183562, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183691, blockIndex.startchar = 183850, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183932, blockIndex.startchar = 183955, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 194564, blockIndex.startchar = 195060, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 917505, blockIndex.startchar = 917631, blockIndex.endchar = 131074, codepoint = 96
+block not found, _FontHeader.numlookupblocks = 49, codepoint=20002
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 27 = cutf8 charLen = 1
+substring iscDrawCharAt() codepoint=99
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 28 = ⸮utf8 charLen = 4
+substring is𠀃blockIndex = 32, blockIndex.startchar = 505, blockIndex.endchar = 131075, codepoint = 1073685326
+blockIndex = 593, blockIndex.startchar = 609, blockIndex.endchar = 131075, codepoint = 97
+blockIndex = 710, blockIndex.startchar = 732, blockIndex.endchar = 131075, codepoint = 90
+blockIndex = 913, blockIndex.startchar = 1105, blockIndex.endchar = 131075, codepoint = 90
+blockIndex = 8208, blockIndex.startchar = 8251, blockIndex.endchar = 131075, codepoint = 91
+blockIndex = 8364, blockIndex.startchar = 8364, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8451, blockIndex.startchar = 8601, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8712, blockIndex.startchar = 8895, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8978, blockIndex.startchar = 8978, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 9312, blockIndex.startchar = 9371, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 9472, blockIndex.startchar = 9794, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 11905, blockIndex.startchar = 11978, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 12272, blockIndex.startchar = 12585, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 12832, blockIndex.startchar = 12849, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 12963, blockIndex.startchar = 12963, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 13198, blockIndex.startchar = 40891, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 59244, blockIndex.startchar = 59492, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 63788, blockIndex.startchar = 63893, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 63975, blockIndex.startchar = 64041, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65072, blockIndex.startchar = 65131, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65281, blockIndex.startchar = 65374, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65504, blockIndex.startchar = 65509, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 160620, blockIndex.startchar = 178205, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 178360, blockIndex.startchar = 178361, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 178887, blockIndex.startchar = 178888, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179039, blockIndex.startchar = 179076, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179227, blockIndex.startchar = 179228, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179575, blockIndex.startchar = 179591, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179703, blockIndex.startchar = 179753, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180265, blockIndex.startchar = 180266, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180393, blockIndex.startchar = 180426, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180693, blockIndex.startchar = 180729, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180860, blockIndex.startchar = 180900, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181015, blockIndex.startchar = 181092, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181384, blockIndex.startchar = 181399, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181570, blockIndex.startchar = 181570, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181779, blockIndex.startchar = 181835, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182060, blockIndex.startchar = 182063, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182175, blockIndex.startchar = 182269, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182489, blockIndex.startchar = 182557, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182786, blockIndex.startchar = 182798, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182909, blockIndex.startchar = 182953, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183081, blockIndex.startchar = 183246, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183382, blockIndex.startchar = 183391, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183541, blockIndex.startchar = 183562, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183691, blockIndex.startchar = 183850, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183932, blockIndex.startchar = 183955, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 194564, blockIndex.startchar = 195060, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 917505, blockIndex.startchar = 917631, blockIndex.endchar = 131075, codepoint = 96
+block not found, _FontHeader.numlookupblocks = 49, codepoint=20003
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 32 = dutf8 charLen = 1
+substring isdDrawCharAt() codepoint=100
+.DrawTextAt() text is [Abcdef 於是地 a𠀁b𠀂c𠀃d]
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 0 = Autf8 charLen = 1
+substring isADrawCharAt() codepoint=65
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 1 = butf8 charLen = 1
+substring isbDrawCharAt() codepoint=98
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 2 = cutf8 charLen = 1
+substring iscDrawCharAt() codepoint=99
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 3 = dutf8 charLen = 1
+substring isdDrawCharAt() codepoint=100
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 4 = eutf8 charLen = 1
+substring iseDrawCharAt() codepoint=101
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 5 = futf8 charLen = 1
+substring isfDrawCharAt() codepoint=102
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 6 =  utf8 charLen = 1
+substring is DrawCharAt() codepoint=32
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 7 = ⸮utf8 charLen = 3
+substring is於DrawCharAt() codepoint=26044
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 10 = ⸮utf8 charLen = 3
+substring is是DrawCharAt() codepoint=26159
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 13 = ⸮utf8 charLen = 3
+substring is地DrawCharAt() codepoint=22320
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 16 =  utf8 charLen = 1
+substring is DrawCharAt() codepoint=32
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 17 = autf8 charLen = 1
+substring isaDrawCharAt() codepoint=97
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 18 = ⸮utf8 charLen = 4
+substring is𠀁blockIndex = 32, blockIndex.startchar = 505, blockIndex.endchar = 131073, codepoint = 1073685326
+blockIndex = 593, blockIndex.startchar = 609, blockIndex.endchar = 131073, codepoint = 97
+blockIndex = 710, blockIndex.startchar = 732, blockIndex.endchar = 131073, codepoint = 90
+blockIndex = 913, blockIndex.startchar = 1105, blockIndex.endchar = 131073, codepoint = 90
+blockIndex = 8208, blockIndex.startchar = 8251, blockIndex.endchar = 131073, codepoint = 91
+blockIndex = 8364, blockIndex.startchar = 8364, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 8451, blockIndex.startchar = 8601, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 8712, blockIndex.startchar = 8895, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 8978, blockIndex.startchar = 8978, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 9312, blockIndex.startchar = 9371, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 9472, blockIndex.startchar = 9794, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 11905, blockIndex.startchar = 11978, blockIndex.endchar = 131073, codepoint = 92
+blockIndex = 12272, blockIndex.startchar = 12585, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 12832, blockIndex.startchar = 12849, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 12963, blockIndex.startchar = 12963, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 13198, blockIndex.startchar = 40891, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 59244, blockIndex.startchar = 59492, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 63788, blockIndex.startchar = 63893, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 63975, blockIndex.startchar = 64041, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 65072, blockIndex.startchar = 65131, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 65281, blockIndex.startchar = 65374, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 65504, blockIndex.startchar = 65509, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 160620, blockIndex.startchar = 178205, blockIndex.endchar = 131073, codepoint = 94
+blockIndex = 178360, blockIndex.startchar = 178361, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 178887, blockIndex.startchar = 178888, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179039, blockIndex.startchar = 179076, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179227, blockIndex.startchar = 179228, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179575, blockIndex.startchar = 179591, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 179703, blockIndex.startchar = 179753, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180265, blockIndex.startchar = 180266, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180393, blockIndex.startchar = 180426, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180693, blockIndex.startchar = 180729, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 180860, blockIndex.startchar = 180900, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181015, blockIndex.startchar = 181092, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181384, blockIndex.startchar = 181399, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181570, blockIndex.startchar = 181570, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 181779, blockIndex.startchar = 181835, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182060, blockIndex.startchar = 182063, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182175, blockIndex.startchar = 182269, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182489, blockIndex.startchar = 182557, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182786, blockIndex.startchar = 182798, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 182909, blockIndex.startchar = 182953, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183081, blockIndex.startchar = 183246, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183382, blockIndex.startchar = 183391, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183541, blockIndex.startchar = 183562, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183691, blockIndex.startchar = 183850, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 183932, blockIndex.startchar = 183955, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 194564, blockIndex.startchar = 195060, blockIndex.endchar = 131073, codepoint = 96
+blockIndex = 917505, blockIndex.startchar = 917631, blockIndex.endchar = 131073, codepoint = 96
+block not found, _FontHeader.numlookupblocks = 49, codepoint=20001
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 22 = butf8 charLen = 1
+substring isbDrawCharAt() codepoint=98
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 23 = ⸮utf8 charLen = 4
+substring is𠀂blockIndex = 32, blockIndex.startchar = 505, blockIndex.endchar = 131074, codepoint = 1073685326
+blockIndex = 593, blockIndex.startchar = 609, blockIndex.endchar = 131074, codepoint = 97
+blockIndex = 710, blockIndex.startchar = 732, blockIndex.endchar = 131074, codepoint = 90
+blockIndex = 913, blockIndex.startchar = 1105, blockIndex.endchar = 131074, codepoint = 90
+blockIndex = 8208, blockIndex.startchar = 8251, blockIndex.endchar = 131074, codepoint = 91
+blockIndex = 8364, blockIndex.startchar = 8364, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 8451, blockIndex.startchar = 8601, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 8712, blockIndex.startchar = 8895, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 8978, blockIndex.startchar = 8978, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 9312, blockIndex.startchar = 9371, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 9472, blockIndex.startchar = 9794, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 11905, blockIndex.startchar = 11978, blockIndex.endchar = 131074, codepoint = 92
+blockIndex = 12272, blockIndex.startchar = 12585, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 12832, blockIndex.startchar = 12849, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 12963, blockIndex.startchar = 12963, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 13198, blockIndex.startchar = 40891, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 59244, blockIndex.startchar = 59492, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 63788, blockIndex.startchar = 63893, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 63975, blockIndex.startchar = 64041, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 65072, blockIndex.startchar = 65131, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 65281, blockIndex.startchar = 65374, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 65504, blockIndex.startchar = 65509, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 160620, blockIndex.startchar = 178205, blockIndex.endchar = 131074, codepoint = 94
+blockIndex = 178360, blockIndex.startchar = 178361, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 178887, blockIndex.startchar = 178888, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179039, blockIndex.startchar = 179076, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179227, blockIndex.startchar = 179228, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179575, blockIndex.startchar = 179591, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 179703, blockIndex.startchar = 179753, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180265, blockIndex.startchar = 180266, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180393, blockIndex.startchar = 180426, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180693, blockIndex.startchar = 180729, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 180860, blockIndex.startchar = 180900, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181015, blockIndex.startchar = 181092, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181384, blockIndex.startchar = 181399, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181570, blockIndex.startchar = 181570, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 181779, blockIndex.startchar = 181835, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182060, blockIndex.startchar = 182063, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182175, blockIndex.startchar = 182269, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182489, blockIndex.startchar = 182557, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182786, blockIndex.startchar = 182798, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 182909, blockIndex.startchar = 182953, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183081, blockIndex.startchar = 183246, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183382, blockIndex.startchar = 183391, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183541, blockIndex.startchar = 183562, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183691, blockIndex.startchar = 183850, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 183932, blockIndex.startchar = 183955, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 194564, blockIndex.startchar = 195060, blockIndex.endchar = 131074, codepoint = 96
+blockIndex = 917505, blockIndex.startchar = 917631, blockIndex.endchar = 131074, codepoint = 96
+block not found, _FontHeader.numlookupblocks = 49, codepoint=20002
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 27 = cutf8 charLen = 1
+substring iscDrawCharAt() codepoint=99
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 28 = ⸮utf8 charLen = 4
+substring is𠀃blockIndex = 32, blockIndex.startchar = 505, blockIndex.endchar = 131075, codepoint = 1073685326
+blockIndex = 593, blockIndex.startchar = 609, blockIndex.endchar = 131075, codepoint = 97
+blockIndex = 710, blockIndex.startchar = 732, blockIndex.endchar = 131075, codepoint = 90
+blockIndex = 913, blockIndex.startchar = 1105, blockIndex.endchar = 131075, codepoint = 90
+blockIndex = 8208, blockIndex.startchar = 8251, blockIndex.endchar = 131075, codepoint = 91
+blockIndex = 8364, blockIndex.startchar = 8364, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8451, blockIndex.startchar = 8601, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8712, blockIndex.startchar = 8895, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 8978, blockIndex.startchar = 8978, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 9312, blockIndex.startchar = 9371, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 9472, blockIndex.startchar = 9794, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 11905, blockIndex.startchar = 11978, blockIndex.endchar = 131075, codepoint = 92
+blockIndex = 12272, blockIndex.startchar = 12585, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 12832, blockIndex.startchar = 12849, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 12963, blockIndex.startchar = 12963, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 13198, blockIndex.startchar = 40891, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 59244, blockIndex.startchar = 59492, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 63788, blockIndex.startchar = 63893, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 63975, blockIndex.startchar = 64041, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65072, blockIndex.startchar = 65131, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65281, blockIndex.startchar = 65374, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 65504, blockIndex.startchar = 65509, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 160620, blockIndex.startchar = 178205, blockIndex.endchar = 131075, codepoint = 94
+blockIndex = 178360, blockIndex.startchar = 178361, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 178887, blockIndex.startchar = 178888, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179039, blockIndex.startchar = 179076, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179227, blockIndex.startchar = 179228, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179575, blockIndex.startchar = 179591, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 179703, blockIndex.startchar = 179753, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180265, blockIndex.startchar = 180266, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180393, blockIndex.startchar = 180426, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180693, blockIndex.startchar = 180729, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 180860, blockIndex.startchar = 180900, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181015, blockIndex.startchar = 181092, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181384, blockIndex.startchar = 181399, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181570, blockIndex.startchar = 181570, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 181779, blockIndex.startchar = 181835, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182060, blockIndex.startchar = 182063, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182175, blockIndex.startchar = 182269, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182489, blockIndex.startchar = 182557, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182786, blockIndex.startchar = 182798, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 182909, blockIndex.startchar = 182953, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183081, blockIndex.startchar = 183246, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183382, blockIndex.startchar = 183391, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183541, blockIndex.startchar = 183562, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183691, blockIndex.startchar = 183850, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 183932, blockIndex.startchar = 183955, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 194564, blockIndex.startchar = 195060, blockIndex.endchar = 131075, codepoint = 96
+blockIndex = 917505, blockIndex.startchar = 917631, blockIndex.endchar = 131075, codepoint = 96
+block not found, _FontHeader.numlookupblocks = 49, codepoint=20003
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 32 = dutf8 charLen = 1
+substring isdDrawCharAt() codepoint=100
+.DrawTextAt() text is [Abcdef 於是地 a𠀁b𠀂c𠀃d]
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 0 = Autf8 charLen = 1
+substring isADrawCharAt() codepoint=65
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 1 = butf8 charLen = 1
+substring isbDrawCharAt() codepoint=98
+String=Abcdef 於是地 a𠀁b𠀂c𠀃d
+char at pos 2 = cutf8 charLen = 1
+substring iscDrawCharAt() codepoint=99

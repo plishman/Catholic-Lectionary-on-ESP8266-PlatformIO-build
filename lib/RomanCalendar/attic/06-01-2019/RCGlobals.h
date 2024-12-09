@@ -1,0 +1,27 @@
+#ifndef _RCGLOBALS_H
+#define _RCGLOBALS_H
+	#define LECT_VER "0.7"
+
+    #define MAX_DEEPSLEEP_SECONDS 4294
+
+	#define DEBUG_PRT I2CSerial
+	#define PAGE_HEIGHT GxGDEW027C44_PAGE_HEIGHT
+	#define PAGE_WIDTH GxGDEW027C44_WIDTH
+	#define PAGE_COUNT GxGDEW027C44_PAGES
+
+	#define DISPLAY_PORTRAIT true
+
+	#define _PSIZE_X GxGDEW027C44_WIDTH
+	#define _PSIZE_Y GxGDEW027C44_HEIGHT
+
+	#if DISPLAY_PORTRAIT == true
+		#define PANEL_SIZE_Y _PSIZE_X
+		#define PANEL_SIZE_X _PSIZE_Y
+	#else
+		#define PANEL_SIZE_X _PSIZE_X
+		#define PANEL_SIZE_Y _PSIZE_Y
+	#endif
+
+	#include <GxEPD.h>
+	#include <GxGDEW027C44/GxGDEW027C44.h>      // 7.5" b/w  640x384 GxGDEW075T8/GxGDEW075T8.cpp  // 2.7" color 176x264 GxGDEW027C44/GxGDEW027C44.cpp
+#endif

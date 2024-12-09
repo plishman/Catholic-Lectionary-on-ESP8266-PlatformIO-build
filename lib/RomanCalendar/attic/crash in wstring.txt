@@ -1,0 +1,111 @@
+Decoding 28 results
+0x4010053d: _umm_realloc at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266\umm_malloc/umm_malloc.c line 1495
+:  (inlined by) realloc at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266\umm_malloc/umm_malloc.c line 1713
+0x4010053d: _umm_realloc at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266\umm_malloc/umm_malloc.c line 1495
+:  (inlined by) realloc at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266\umm_malloc/umm_malloc.c line 1713
+0x40223f3b: String::changeBuffer(unsigned int) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x40223f3b: String::changeBuffer(unsigned int) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x40223f87: String::reserve(unsigned int) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x40223fb9: String::copy(char const*, unsigned int) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x40100000: _stext at ?? line ?
+0x402240c0: String::operator=(String const&) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x402240e8: String::String(String const&) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x40100000: _stext at ?? line ?
+0x402109ce: DiskFont::DrawStringAt(int, int, String, FrameBuffer&, unsigned short, String, bool, bool) at C:\Users\Phil Lishman\Documents\Arduino\libraries\RomanCalendar/DiskFont.cpp line 365
+0x40100000: _stext at ?? line ?
+0x40223f87: String::reserve(unsigned int) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x402240c0: String::operator=(String const&) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x402196f3: TextBuffer::render(FrameBuffer&, DiskFont&, int) at C:\Users\Phil Lishman\Documents\Arduino\libraries\RomanCalendar/TextBuffer.cpp line 175
+0x40107069: __digitalWrite at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/core_esp8266_wiring_digital.c line 84
+0x40208cc5: updateDisplay(DISPLAY_UPDATE_TYPE, String, unsigned short) at C:\Users\Phil Lishman\Documents\Arduino\libraries\GxEPD/GxGDEW042Z15/GxGDEW042Z15.cpp line 1147
+0x40224006: String::String(char const*) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x40208e63: updateDisplay(DISPLAY_UPDATE_TYPE) at C:\Users\Phil Lishman\Documents\Arduino\libraries\GxEPD/GxGDEW042Z15/GxGDEW042Z15.cpp line 1147
+0x40223ee0: String::~String() at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x4020a752: display_calendar(String, Calendar*, String, bool, bool, bool) at C:\Users\Phil Lishman\Documents\Arduino\libraries\GxEPD/GxGDEW042Z15/GxGDEW042Z15.cpp line 1147
+0x40223f87: String::reserve(unsigned int) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x402240c0: String::operator=(String const&) at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x4020abac: loop at C:\Users\Phil Lishman\Documents\Arduino\libraries\GxEPD/GxGDEW042Z15/GxGDEW042Z15.cpp line 1147
+0x40223ee0: String::~String() at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/WString.cpp line 545
+0x40224b68: loop_wrapper at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/core_esp8266_main.cpp line 57
+0x40100710: cont_norm at C:\Users\Phil Lishman\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0\cores\esp8266/cont.S line 109
+
+
+
+at 11/05/2019 22:07:23
+Crash # at 34126 ms
+Reason of restart: 3
+Exception cause: 4
+epc1=0x40000f83 epc2=0x00000000 epc3=0x00000000 excvaddr=0x00000000 depc=0x00000000
+>>>stack>>>
+3fff4320: 00000010 00000010 00000000 4010053d 
+3fff4330: 00000010 3fff43e0 3fff43e0 3fff49ac 
+3fff4340: 00000010 00000010 00000000 4010053d 
+3fff4350: 00000010 3fff43b0 3fff43b0 40223f3b 
+3fff4360: 3fff7314 00000001 3fff43b0 00000019 
+3fff4370: 00000010 3fff43e0 3fff43e0 40223f3b 
+3fff4380: 3fff9104 00000001 3fff43e0 40223f87 
+3fff4390: 3fff49ac 0000048b 3fff43e0 40223fb9 
+3fff43a0: 3fff2770 40100000 3fff43e0 402240c0 
+3fff43b0: 00000000 00000000 00000000 402240e8 
+3fff43c0: 3fff2770 40100000 00000000 402109ce 
+3fff43d0: 3fff2e2c 00000000 0000001e 0000001e 
+3fff43e0: 00000000 00000000 00000000 00000000 
+3fff43f0: 00000000 00000000 3fff72ec 0000000f 
+3fff4400: 00000000 3fff9104 0000000f 00000001 
+3fff4410: 00000000 40100000 3fff809c 00000004 
+3fff4420: 3fff449c 00000000 01380000 405d3000 
+3fff4430: 000000e1 3fff2e2c 3fff4490 40223f87 
+3fff4440: 0000003c 00000001 3fff4490 00000004 
+3fff4450: 3fff2770 3fff4490 3fff4490 402240c0 
+3fff4460: 3fff361c 00000000 3fff97b4 3fff2e10 
+3fff4470: 3fff2770 3fff4490 3fff97b4 402196f3 
+3fff4480: 3fff4490 00000000 00000000 00000001 
+3fff4490: 3fff7444 0000003f 0000003c 3fff74cc 
+3fff44a0: 0000003f 0000003c 00000000 40107069 
+3fff44b0: 3fff2e2c 00000000 00000000 000000e1 
+3fff44c0: 00000010 00000001 5fea0002 00000000 
+3fff44d0: 7831bb02 3fff2e2c 0000ea5f 00000001 
+3fff44e0: 3fff2e2c 3fff3290 3fff3260 40208cc5 
+3fff44f0: 3fff2770 3fff2b70 3fff4520 40224006 
+3fff4500: 3ffeb7a8 000004a4 000004a4 3fff4664 
+3fff4510: 00000000 3fff3290 00000000 40208e63 
+3fff4520: 3fff946c 0000000f 00000000 40223ee0 
+3fff4530: 00000000 3fff3290 3fff4620 4020a752 
+3fff4540: 00000000 00000000 00000000 00000000 
+3fff4550: 00000000 00000000 00000000 00000000 
+3fff4560: 00000000 00000000 00000000 00000000 
+3fff4570: 00000000 00000000 00000000 00000000 
+3fff4580: 00000000 00000000 00000000 00000000 
+3fff4590: 00000000 00010000 00000000 40490000 
+3fff45a0: 3fff0000 00000001 00000002 3ffe0101 
+3fff45b0: 00000000 00000000 00000000 00000000 
+3fff45c0: 00000000 00000000 3fff46d8 40223f87 
+3fff45d0: 00000001 00000001 00000000 3fff46e4 
+3fff45e0: 00000001 3fff707c 3fff46d8 402240c0 
+3fff45f0: 3ffeb7a8 3fff46d8 3fff3290 3ffeb7a8 
+3fff4600: 3fff4720 3fff707c 3fff3290 4020abac 
+3fff4610: 00000001 00000001 00000000 00000000 
+3fff4620: 5cd74792 00000000 3fff66c4 0000000f 
+3fff4630: 00000001 3fff66dc 0000000f 00000001 
+3fff4640: 3fff66f4 0000000f 0000000d 3fff670c 
+3fff4650: 0000000f 00000005 3fff6724 0000000f 
+3fff4660: 00000007 3fff73b4 0000001f 0000001c 
+3fff4670: 00000116 7fff0000 3fff6dcc 0000000f 
+3fff4680: 00000000 3fff6de4 0000000f 00000000 
+3fff4690: 3fff6dfc 0000000f 00000000 3fff6e14 
+3fff46a0: 0000000f 00000000 3fff6e2c 00000000 
+3fff46b0: 00000001 3fff7164 3fff7234 3fff6fa4 
+3fff46c0: 3fff3290 00000000 ffffffff ffffffff 
+3fff46d0: 00000005 3fff3290 3fff71bc 0000000f 
+3fff46e0: 0000000c 3fff707c 0000000f 0000000b 
+3fff46f0: 00000003 00000000 00000000 00000000 
+3fff4700: 00000000 00000000 3fff6db4 0000000f 
+3fff4710: 0000000c 3fff7514 0000001f 0000000b 
+3fff4720: 0716070e 3fff050b 00000031 40223ee0 
+3fff4730: 5cd74792 00000000 3fff6e2c 00010101 
+3fff4740: 00000000 00000001 00000001 3fff73dc 
+3fff4750: 3fff71bc 00000000 8049eca5 f4a3f059 
+3fff4760: feefeffe feefeffe feefeffe 3fff3764 
+3fff4770: 3fffdad0 00000000 3fff375c 40224b68 
+3fff4780: feefeffe feefeffe 3fff3770 40100710 
+<<<stack<<<

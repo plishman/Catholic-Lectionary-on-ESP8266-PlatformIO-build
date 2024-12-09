@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../Arduino/romancalendar"
+		},
+		{
+			"name": "241024-142758-nodemcuv2",
+			"path": "."
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true
+	}
+}

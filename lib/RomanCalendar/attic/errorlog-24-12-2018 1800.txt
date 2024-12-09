@@ -1,0 +1,1409 @@
+ïäree memory = 23768
+reset reason: 6
+Lectionary 0.7
+
+Woken by Alarm 1
+--------------------------
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0123456789
+--------------------------
+Running
+Battery voltage is 3.73
+DS3231 Datetime = 24/12/0018 18:28:41
+UTC Datetime = 24/12/2018 18:28:41
+Read:
+
+CRC32 of data: F8F5652A
+CRC32 read from RTC: 8D932DD
+CRC32 in RTC memory doesn't match CRC32 of data. Data is probably invalid!
+rtcData memory is invalid (ESP8266 has been powered off), bRetryWPSConnect defaulting to True
+On battery power - not attempting to connect to network. Connect power to use lectionary setup (http://lectionary.local/).
+*1*
+
+I18n::get_config() lectionary_config_number = 2
+csv_record: "[en] New Jerusalem Bible (font tuning:50%)","en","/locales/en.yml","/sanct/un-en.txt","/Bibles/njb.csv","Lect/USCCB","0","1","builtin","right_to_left=false","50"
+csv_record: "[en] King James Bible (Calibri 10pt, font tuning:50%)","en","/locales/en.yml","/sanct/un-en.txt","/Bibles/eng_kjv.csv","Lect/USCCB","0","0","builtin","right_to_left=false","50"
+csv_record: "[en] King James Bible (Times 10pt, font tuning:50%)","en","/locales/en.yml","/sanct/un-en.txt","/Bibles/eng_kjv.csv","Lect/USCCB","0","0","/Fonts/time10x4.lft","right_to_left=false","50"
+        desc=[en] King James Bible (Times 10pt, font tuning:50%)
+        lang=en
+        yml_filename=/locales/en.yml
+        sanctorale_filename=/sanct/un-en.txt
+        bible_filename=/Bibles/eng_kjv.csv
+        lectionary path=Lect/USCCB
+        transfer_to_sunday=0
+        celebrate_feast_of_christ_eternal_priest=0
+        font filename=/Fonts/time10x4.lft
+        right_to_left=0
+        font fixed spacing=1
+        font fixed spacecharwidth=2
+        font tuning=50.00 percent
+        font use fixed spacing: No (If not using builtin font, will use character advanceWidths and percent tuning value instead)
+        font use fixed spacecharwidth: No (If not using builtin font, will use space character advanceWidth and percent tuning value instead)
+* selected
+
+Ordinal type is 1, english
+
+Ordinal type is 1, english
+Created new calendar object
+Bidi::Ellipsis text set to [..]
+*2*
+
+Getting datetime...
+DS3231 Datetime = 24/12/0018 18:28:43
+UTC Datetime = 24/12/2018 18:28:43
+c.data.timezone_offset: 0.00
+c.data.lectionary_config_number:        2
+c.data.debug_on:        0
+c.data.dst_offset:      1.00
+c.data.dst_start_month: 3
+c.data.dst_start_day:   30
+c.data.dst_start_hour:  1
+c.data.dst_end_month:   10
+c.data.dst_end_day:     27
+c.data.dst_end_hour:    1
+c.data.epd_contrast:    2
+
+c.crc32:        98be245e
+Standard Time in effect
+Datetime = 24/12/2018 18:28:43
+Input date = 24/12/2018 18:28:43
+Rounded date = 24/12/2018 18:28:43
+Got datetime.
+*3*
+
+Timezone offset is 0.00
+The local time is 24-12-2018 18:28:43
+got temporale
+year = 2018     Palm Sunday:14-4-2019   Annunciation: 25-3-2019 Start of Holy Week: 15-4-2019   End of Easter Octave: 28-4-2019Joseph Husband of Mary: 19-3-2019
+do_transfers() complete
+got sanctorale
+Lectionary number is from temporale, L13
+*4*
+
+24 Dec 2018     Advent  Christmas Eve   violet  Privileged ferials
+*5*
+
+Lectionary path is Lect/USCCB/
+testing Lectionary number 13
+testing file Lect/USCCB/13/G/C:present
+Using Liturgical Year/Cycle C
+testing file Lect/USCCB/13/OT/C:present
+testing file Lect/USCCB/13/NT/C:present
+testing file Lect/USCCB/13/PS/C:present
+OT:1 NT:1 PS:1 G:1
+getLectionaryReading() bReturnReadingFromAllHours=true hour=18
+Christmas Eve vigil Mass
+
+Lectionary::get() ly = C, lc = 1, filename = Lect/USCCB/13/OT
+Looking for entry for liturgical year...done.
+Selected font is /Fonts/time10x4.lft
+Opened font file from SD Card
+FontHeader
+charheight=15
+startchar=32
+endchar=65532
+numlookupblocks=18
+spacecharwidth=2
+
+Diskfont blocktable count = 18, size = 216
+Diskfont is available
+Font opened successfully
+Displaying calendar
+Displaying verses
+refs from lectionary: Isa 62:1-5
+Bible::Bible()
+BibleVerse::BibleVerse()
+Bible::add_reference(): refs=Isa 62:1-5 [22 62:1 - 62:5]
+Isa 62:1-5      Isaiah, 62:1--5-
+
+62:BibleVerse::get() 22 62:1
+Index filename is /Bibles/eng_kjv/Bible/23_062.edb
+bible filename is /Bibles/eng_kjv.csv
+fileOffsetStr.length() = 7
+fileOffsetStr = 2908479
+file offset string is 2908479    file offset = 2908479
+verse_text="Isaiah",23,62,1,"For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth."
+
+ 1 sentence_range=-, numRecords=1
+get_verse() "Isaiah",23,62,1,"For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth."
+get_verse() sentence_range=-, numRecords=1
+get_verse() *1*
+pos = 0
+fragment=Isaiah
+pos = 9
+fragment=23
+pos = 12
+fragment=62
+pos = 15
+fragment=1
+pos = 17
+fragment=For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth.
+fragment=For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth.
+get_verse() *2*
+get_verse() *3*
+parsing subrange reference
+BibleVerse::get() 22 1:1
+Index filename is /Bibles/eng_kjv/Bible/23_001.edb
+bible filename is /Bibles/eng_kjv.csv
+fileOffsetStr.length() = 7
+fileOffsetStr = 2704615
+file offset string is 2704615    file offset = 2704615
+verse_text="Isaiah",23,1,1,"The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah."
+
+refs_i18n = Isaiah 62:1-5
+epd_verse() verse=<i>Isaiah 62:1-5</i> For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth.
+
+getColorMap() word is [<i>Isaiah 62:1-5</i> For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth.]
+getColorMap() cmap is [RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+
+Bidi::RenderText(): str  =[Isaiah 62:1-5 For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth.]
+Bidi::RenderText(): cmap =[RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=15/
+startstrpos = 0, endstrpos = 6
+word is: [Isaiah] word textwidth (px) is: [32] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=203, startstrpos=0, endstrpos=0, textwidth=0
+>I>s>a>i>a>h>>6>2>:>1>->5>>F>o>r>>Z>i>o>n>'>s>>s>a>k>e>>w>i>l>l>>I>>n>o>t>>h>o>l>d>>m>y>>p>eGetString() *startstrpos = 0, *endstrpos = 0, lastwordendstrpos = 49
+GetString() Newline: dcurrwidth=266 dmaxwidth=264
+
+bRTL = ->
+xpos=0, s.length=203, startstrpos=0, endstrpos=49, textwidth=253
+-
+Adding: [Isaiah 62:1-5 For Zion's sake will I not hold my ]
+        [RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=30/
+startstrpos = 49, endstrpos = 55
+word is: [peace,] word textwidth (px) is: [34] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=203, startstrpos=49, endstrpos=49, textwidth=253
+>p>e>a>c>e>,>>a>n>d>>f>o>r>>J>e>r>u>s>a>l>e>m>'>s>>s>a>k>e>>I>>w>i>l>l>>n>o>t>>r>e>s>t>,>>u>nGetString() *startstrpos = 49, *endstrpos = 49, lastwordendstrpos = 98
+GetString() Newline: dcurrwidth=269 dmaxwidth=264
+
+bRTL = ->
+xpos=0, s.length=203, startstrpos=49, endstrpos=98, textwidth=253
+-
+Adding: [peace, and for Jerusalem's sake I will not rest, ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=45/
+startstrpos = 98, endstrpos = 103
+word is: [until] word textwidth (px) is: [28] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=203, startstrpos=98, endstrpos=98, textwidth=253
+>u>n>t>i>l>>t>h>e>>r>i>g>h>t>e>o>u>s>n>e>s>s>>t>h>e>r>e>o>f>>g>o>>f>o>r>t>h>>a>s>>b>r>i>g>h>tGetString() *startstrpos = 98, *endstrpos = 98, lastwordendstrpos = 142
+GetString() Newline: dcurrwidth=266 dmaxwidth=264
+
+bRTL = ->
+xpos=0, s.length=203, startstrpos=98, endstrpos=142, textwidth=233
+-
+Adding: [until the righteousness thereof go forth as ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=60/
+startstrpos = 142, endstrpos = 153
+word is: [brightness,] word textwidth (px) is: [58] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=203, startstrpos=142, endstrpos=142, textwidth=233
+>b>r>i>g>h>t>n>e>s>s>,>>a>n>d>>t>h>e>>s>a>l>v>a>t>i>o>n>>t>h>e>r>e>o>f>>a>s>>a>>l>a>m>p>>t>hGetString() *startstrpos = 142, *endstrpos = 142, lastwordendstrpos = 190
+GetString() Newline: dcurrwidth=268 dmaxwidth=264
+
+bRTL = ->
+xpos=0, s.length=203, startstrpos=142, endstrpos=190, textwidth=256
+-
+Adding: [brightness, and the salvation thereof as a lamp ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=75/
+startstrpos = 190, endstrpos = 194
+word is: [that] word textwidth (px) is: [22] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=203, startstrpos=190, endstrpos=190, textwidth=256
+>t>h>a>t>>b>u>r>n>e>t>h>GetString() *startstrpos = 190, *endstrpos = 190, lastwordendstrpos = 203
+
+bRTL = ->
+xpos=0, s.length=203, startstrpos=190, endstrpos=203, textwidth=72
+-
+Adding: [that burneth.]
+        [BBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+epd_verse returned false
+
+BibleVerse::get() 22 62:2
+Index filename is /Bibles/eng_kjv/Bible/23_062.edb
+bible filename is /Bibles/eng_kjv.csv
+fileOffsetStr.length() = 7
+fileOffsetStr = 2908689
+file offset string is 2908689    file offset = 2908689
+verse_text="Isaiah",23,62,2,"And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name."
+
+ 2 sentence_range=[All], numRecords=1
+get_verse() "Isaiah",23,62,2,"And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name."
+get_verse() sentence_range=[All], numRecords=1
+get_verse() *1*
+pos = 0
+fragment=Isaiah
+pos = 9
+fragment=23
+pos = 12
+fragment=62
+pos = 15
+fragment=2
+pos = 17
+fragment=And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name.
+fragment=And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name.
+get_verse() *2*
+get_verse() *3*
+Sentence range is empty or max fragment number > numRecords: returning whole verse
+epd_verse() verse=And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name.
+
+getColorMap() word is [And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name.]
+getColorMap() cmap is [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+
+Bidi::RenderText(): str  =[And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name.]
+Bidi::RenderText(): cmap =[BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=72 ypos=75/
+startstrpos = 0, endstrpos = 3
+word is: [And] word textwidth (px) is: [25] dwidth_remaining (px) is: [192]
+GetString() xpos=72, s.length=150, startstrpos=0, endstrpos=0, textwidth=0
+>A>n>d>>t>h>e>>G>e>n>t>i>l>e>s>>s>h>a>l>l>>s>e>e>>t>h>y>>r>i>g>hGetString() *startstrpos = 0, *endstrpos = 0, lastwordendstrpos = 31
+GetString() Newline: dcurrwidth=192 dmaxwidth=192
+
+bRTL = ->
+xpos=72, s.length=150, startstrpos=0, endstrpos=31, textwidth=169
+-
+Adding: [And the Gentiles shall see thy ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=90/
+startstrpos = 31, endstrpos = 45
+word is: [righteousness,] word textwidth (px) is: [76] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=150, startstrpos=31, endstrpos=31, textwidth=169
+>r>i>g>h>t>e>o>u>s>n>e>s>s>,>>a>n>d>>a>l>l>>k>i>n>g>s>>t>h>y>>g>l>o>r>y>:>>a>n>d>>t>h>o>u>>sGetString() *startstrpos = 31, *endstrpos = 31, lastwordendstrpos = 80
+GetString() Newline: dcurrwidth=267 dmaxwidth=264
+
+bRTL = ->
+xpos=0, s.length=150, startstrpos=31, endstrpos=80, textwidth=263
+-
+Adding: [righteousness, and all kings thy glory: and thou ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=105/
+startstrpos = 80, endstrpos = 85
+word is: [shalt] word textwidth (px) is: [26] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=150, startstrpos=80, endstrpos=80, textwidth=263
+>s>h>a>l>t>>b>e>>c>a>l>l>e>d>>b>y>>a>>n>e>w>>n>a>m>e>,>>w>h>i>c>h>>t>h>e>>m>o>u>t>hGetString() *startstrpos = 80, *endstrpos = 80, lastwordendstrpos = 121
+GetString() Newline: dcurrwidth=268 dmaxwidth=264
+
+bRTL = ->
+xpos=0, s.length=150, startstrpos=80, endstrpos=121, textwidth=231
+-
+Adding: [shalt be called by a new name, which the ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=120/
+startstrpos = 121, endstrpos = 126
+word is: [mouth] word textwidth (px) is: [37] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=150, startstrpos=121, endstrpos=121, textwidth=231
+>m>o>u>t>h>>o>f>>t>h>e>>L>O>R>D>>s>h>a>l>l>>n>a>m>e>GetString() *startstrpos = 121, *endstrpos = 121, lastwordendstrpos = 150
+
+bRTL = ->
+xpos=0, s.length=150, startstrpos=121, endstrpos=150, textwidth=178
+-
+Adding: [mouth of the LORD shall name.]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+epd_verse returned false
+
+BibleVerse::get() 22 62:3
+Index filename is /Bibles/eng_kjv/Bible/23_062.edb
+bible filename is /Bibles/eng_kjv.csv
+fileOffsetStr.length() = 7
+fileOffsetStr = 2908860
+file offset string is 2908860    file offset = 2908860
+verse_text="Isaiah",23,62,3,"Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God."
+
+ 3 sentence_range=[All], numRecords=1
+get_verse() "Isaiah",23,62,3,"Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God."
+get_verse() sentence_range=[All], numRecords=1
+get_verse() *1*
+pos = 0
+fragment=Isaiah
+pos = 9
+fragment=23
+pos = 12
+fragment=62
+pos = 15
+fragment=3
+pos = 17
+fragment=Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God.
+fragment=Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God.
+get_verse() *2*
+get_verse() *3*
+Sentence range is empty or max fragment number > numRecords: returning whole verse
+epd_verse() verse=Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God.
+
+getColorMap() word is [Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God.]
+getColorMap() cmap is [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+
+Bidi::RenderText(): str  =[Thou shalt also be a crown of glory in the hand of the LORD, and a royal diadem in the hand of thy God.]
+Bidi::RenderText(): cmap =[BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=178 ypos=120/
+startstrpos = 0, endstrpos = 4
+word is: [Thou] word textwidth (px) is: [30] dwidth_remaining (px) is: [86]
+GetString() xpos=178, s.length=103, startstrpos=0, endstrpos=0, textwidth=0
+>T>h>o>u>>s>h>a>l>t>>a>l>s>o>>bGetString() *startstrpos = 0, *endstrpos = 0, lastwordendstrpos = 16
+GetString() Newline: dcurrwidth=91 dmaxwidth=86
+
+bRTL = ->
+xpos=178, s.length=103, startstrpos=0, endstrpos=16, textwidth=85
+-
+Adding: [Thou shalt also ]
+        [BBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=0 ypos=135/
+startstrpos = 16, endstrpos = 18
+word is: [be] word textwidth (px) is: [12] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=103, startstrpos=16, endstrpos=16, textwidth=85
+>b>e>>a>>c>r>o>w>n>>o>f>>g>l>o>r>y>>i>n>>t>h>e>>h>a>n>d>>o>f>>t>h>e>>L>O>R>D>,>>a>nGetString() *startstrpos = 16, *endstrpos = 16, lastwordendstrpos = 61
+GetString() Newline: dcurrwidth=270 dmaxwidth=264
+
+bRTL = ->
+xpos=0, s.length=103, startstrpos=16, endstrpos=61, textwidth=256
+-
+Adding: [be a crown of glory in the hand of the LORD, ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+bLastLine is true
+FixNextWordWiderThanDisplay() /xpos=0 ypos=150/
+startstrpos = 61, endstrpos = 64
+word is: [and] word textwidth (px) is: [21] dwidth_remaining (px) is: [264]
+GetString() xpos=0, s.length=103, startstrpos=61, endstrpos=61, textwidth=256
+>a>n>d>>a>>r>o>y>a>l>>d>i>a>d>e>m>>i>n>>t>h>e>>h>a>n>d>>o>f>>t>h>y>>G>o>d>GetString() *startstrpos = 61, *endstrpos = 61, lastwordendstrpos = 103
+
+bRTL = ->
+xpos=0, s.length=103, startstrpos=61, endstrpos=103, textwidth=240
+-
+Adding: [and a royal diadem in the hand of thy God.]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+epd_verse returned false
+
+BibleVerse::get() 22 62:4
+Index filename is /Bibles/eng_kjv/Bible/23_062.edb
+bible filename is /Bibles/eng_kjv.csv
+fileOffsetStr.length() = 7
+fileOffsetStr = 2908984
+file offset string is 2908984    file offset = 2908984
+verse_text="Isaiah",23,62,4,"Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzibah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married."
+
+ 4 sentence_range=[All], numRecords=1
+get_verse() "Isaiah",23,62,4,"Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzibah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married."
+get_verse() sentence_range=[All], numRecords=1
+get_verse() *1*
+pos = 0
+fragment=Isaiah
+pos = 9
+fragment=23
+pos = 12
+fragment=62
+pos = 15
+fragment=4
+pos = 17
+fragment=Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzibah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married.
+fragment=Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzibah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married.
+get_verse() *2*
+get_verse() *3*
+Sentence range is empty or max fragment number > numRecords: returning whole verse
+epd_verse() verse=Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzibah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married.
+
+getColorMap() word is [Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzibah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married.]
+getColorMap() cmap is [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+
+Bidi::RenderText(): str  =[Thou shalt no more be termed Forsaken; neither shall thy land any more be termed Desolate: but thou shalt be called Hephzibah, and thy land Beulah: for the LORD delighteth in thee, and thy land shall be married.]
+Bidi::RenderText(): cmap =[BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+bLastLine is true
+FixNextWordWiderThanDisplay() /xpos=240 ypos=150/
+startstrpos = 0, endstrpos = 4
+word is: [Thou] word textwidth (px) is: [30] dwidth_remaining (px) is: [24]
+GetString() xpos=0, s.length=211, startstrpos=0, endstrpos=0, textwidth=0
+>T>h>o>u>>s>h>a>l>t>>n>o>>m>o>r>e>>b>e>>t>e>r>m>e>d>>F>o>r>s>a>k>e>n>;>>n>e>i>t>hGetString() *startstrpos = 0, *endstrpos = 0, lastwordendstrpos = 39
+GetString() Newline: dcurrwidth=253 dmaxwidth=253
+
+bRTL = ->
+xpos=0, s.length=211, startstrpos=0, endstrpos=39, textwidth=223
+-
+Adding: [Thou shalt no more be termed Forsaken; ]
+        [BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+epd_verse returned true
+
+display_day() d=Christmas Eve
+
+getColorMap() word is [Christmas Eve]
+getColorMap() cmap is [BBBBBBBBBBBBB]
+
+Bidi::RenderText(): str  =[Christmas Eve]
+Bidi::RenderText(): cmap =[BBBBBBBBBBBBB]
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=94 ypos=0/
+startstrpos = 0, endstrpos = 9
+word is: [Christmas] word textwidth (px) is: [54] dwidth_remaining (px) is: [170]
+GetString() xpos=94, s.length=13, startstrpos=0, endstrpos=0, textwidth=0
+>C>h>r>i>s>t>m>a>s>>E>v>eGetString() *startstrpos = 0, *endstrpos = 0, lastwordendstrpos = 10
+
+bRTL = ->
+xpos=94, s.length=13, startstrpos=0, endstrpos=13, textwidth=77
+-
+Adding: [Christmas Eve]
+        [BBBBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+=
+
+
+display_date: s=24 Dec 2018
+
+getColorMap() word is [24 Dec 2018]
+getColorMap() cmap is [BBBBBBBBBBB]
+
+Bidi::RenderText(): str  =[24 Dec 2018]
+Bidi::RenderText(): cmap =[BBBBBBBBBBB]
+bLastLine is false
+FixNextWordWiderThanDisplay() /xpos=203 ypos=161/
+startstrpos = 0, endstrpos = 2
+word is: [24] word textwidth (px) is: [12] dwidth_remaining (px) is: [61]
+GetString() xpos=203, s.length=11, startstrpos=0, endstrpos=0, textwidth=0
+>2>4>>D>e>c>>2>0>1>8GetString() *startstrpos = 0, *endstrpos = 0, lastwordendstrpos = 7
+GetString() Newline: dcurrwidth=61 dmaxwidth=61
+
+bRTL = ->
+xpos=203, s.length=11, startstrpos=0, endstrpos=11, textwidth=61
+-
+Adding: [24 Dec 2018]
+        [BBBBBBBBBBB]
+-
+render_right_to_left=false, bRTLrender=false
+Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+
+getColorMap() word is []
+getColorMap() cmap is []
+
+Bidi::RenderText(): str  =[]
+Bidi::RenderText(): cmap =[]
+Updating Display
+Init Display
+display_reading
+*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*C**h**r**i**s**t**m**a**s** **E**v**e*Text: Christmas Eve
+Colormap: BBBBBBBBBBBBB
+x:94, y:0, w:76, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*2**4** **D**e**c** **2**0**1**8*Text: 24 Dec 2018
+Colormap: BBBBBBBBBBB
+x:203, y:161, w:59, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+.*I**s**a**i**a**h** **6**2**:**1**-**5** **F**o**r** **Z**i**o**n**'**s** **s**a**k**e** **w**i**l**l** **I** **n**o**t** **h**o**l**d** **m**y** *Text: Isaiah 62:1-5 For Zion's sake will I not hold my
+Colormap: RRRRRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:15, w:241, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*p**e**a**c**e**,** **a**n**d** **f**o**r** **J**e**r**u**s**a**l**e**m**'**s** **s**a**k**e** **I** **w**i**l**l** **n**o**t** **r**e**s**t**,** *Text: peace, and for Jerusalem's sake I will not rest,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:30, w:242, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*u**n**t**i**l** **t**h**e** **r**i**g**h**t**e**o**u**s**n**e**s**s** **t**h**e**r**e**o**f** **g**o** **f**o**r**t**h** **a**s** *Text: until the righteousness thereof go forth as
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:45, w:225, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**r**i**g**h**t**n**e**s**s**,** **a**n**d** **t**h**e** **s**a**l**v**a**t**i**o**n** **t**h**e**r**e**o**f** **a**s** **a** **l**a**m**p** *Text: brightness, and the salvation thereof as a lamp
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:60, w:246, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*t**h**a**t** **b**u**r**n**e**t**h**.*Text: that burneth.
+Colormap: BBBBBBBBBBBBB
+x:0, y:75, w:71, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*A**n**d** **t**h**e** **G**e**n**t**i**l**e**s** **s**h**a**l**l** **s**e**e** **t**h**y** *Text: And the Gentiles shall see thy
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:72, y:75, w:162, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*r**i**g**h**t**e**o**u**s**n**e**s**s**,** **a**n**d** **a**l**l** **k**i**n**g**s** **t**h**y** **g**l**o**r**y**:** **a**n**d** **t**h**o**u** *Text: righteousness, and all kings thy glory: and thou
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:90, w:253, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*s**h**a**l**t** **b**e** **c**a**l**l**e**d** **b**y** **a** **n**e**w** **n**a**m**e**,** **w**h**i**c**h** **t**h**e** *Text: shalt be called by a new name, which the
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:105, w:220, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*m**o**u**t**h** **o**f** **t**h**e** **L**O**R**D** **s**h**a**l**l** **n**a**m**e**.*Text: mouth of the LORD shall name.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:120, w:172, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **a**l**s**o** *Text: Thou shalt also
+Colormap: BBBBBBBBBBBBBBBB
+x:178, y:120, w:82, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*b**e** **a** **c**r**o**w**n** **o**f** **g**l**o**r**y** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**e** **L**O**R**D**,** *Text: be a crown of glory in the hand of the LORD,
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:135, w:243, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*a**n**d** **a** **r**o**y**a**l** **d**i**a**d**e**m** **i**n** **t**h**e** **h**a**n**d** **o**f** **t**h**y** **G**o**d**.*Text: and a royal diadem in the hand of thy God.
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:150, w:229, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*T**h**o**u** **s**h**a**l**t** **n**o** **m**o**r**e** **b**e** **t**e**r**m**e**d** **F**o**r**s**a**k**e**n**;** *Text: Thou shalt no more be termed Forsaken;
+Colormap: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+x:0, y:165, w:215, h:15, color:0, right_to_left:0, reverse_string:0
+
+IsEmpty: false
+*[**.**.**]*Text: [..]
+Colormap:
+x:223, y:165, w:11, h:15, color:0, right_to_left:0, reverse_string:0

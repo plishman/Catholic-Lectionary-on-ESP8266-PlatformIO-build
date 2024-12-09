@@ -1,0 +1,687 @@
+#include "Bidi.h"	
+
+#undef DEBUG_PRT
+#define DEBUG_PRT Serial
+	
+//Bidi::Bidi() {
+//}
+	
+bool Bidi::ExpectRTL(String s, int* pos) {
+	String ch = utf8CharAt(s, *pos);
+	
+	if (ch == "") return false;
+	
+	uint32_t codepoint = codepointUtf8(ch);
+	
+	if (IsRightToLeftChar(codepoint)) {
+		*pos += ch.length();
+		return true;
+	}
+	
+	return false;
+}	
+
+bool Bidi::ExpectStr(String s, int* pos, String strtoexpect) {
+	if (s.indexOf(strtoexpect, *pos) == *pos) {
+		*pos += strtoexpect.length();
+		return true;
+	}
+	return false;
+}
+
+bool Bidi::ExpectEmphasisTag(String s, int* pos, bool* bEmphasisOn, bool* bLineBreak) {
+// return true and advance the string index *pos when either <i> <b> </i> or </b> tags are found. *pos will be advanced past the last closing > in the tag
+// *Emphasis_On will be left unchanged if no emphasis tag is found at the string starting in position *pos
+// In this way, Emphasis_On can persist when the closing tag is found in a later call to the function.
+	//DEBUG_PRT.printf("ExpectEmphasisTag: str at pos=%s\n", s.substring(*pos, *pos + 5).c_str());
+
+	if (s.indexOf("<i>",  *pos) == *pos) { *bEmphasisOn = true;  ExpectStr(s, pos, "<i>");  return true; } // ExpectStr will advance pos to the end of the tag 
+	if (s.indexOf("<b>",  *pos) == *pos) { *bEmphasisOn = true;  ExpectStr(s, pos, "<b>");  return true; } // in string s
+	if (s.indexOf("</i>", *pos) == *pos) { *bEmphasisOn = false; ExpectStr(s, pos, "</i>"); return true; } 
+	if (s.indexOf("</b>", *pos) == *pos) { *bEmphasisOn = false; ExpectStr(s, pos, "</b>"); return true; }
+	if (s.indexOf("<br>", *pos) == *pos) { *bLineBreak   = true;  ExpectStr(s, pos, "<br>"); return true; }
+	if (s.indexOf("<br/>",*pos) == *pos) { *bLineBreak   = true;  ExpectStr(s, pos, "<br/>");return true; }
+	
+	return false;
+}
+
+bool Bidi::ExpectEmphasisTag(String s, int pos) {
+// nondestructive test for an emphasis tag - does not advance the string index, or change the state of the bEmphasisOn flag
+
+	int p = pos;
+	bool e = false;
+	bool b = false;
+	
+	return ExpectEmphasisTag(s, &p, &e, &b);
+}
+
+bool Bidi::ExpectEmphasisTag(String s, int* pos) {
+// destructive test for an emphasis tag - advances the string index, but does not change the state of the bEmphasisOn flag
+
+	bool e = false;
+	bool b = false;
+	
+	return ExpectEmphasisTag(s, pos, &e, &b);
+}
+
+bool Bidi::ExpectEmphasisTagBefore(String s, int* pos, int* skipped_count) {
+// destructive test for an emphasis tag - decrements the string index
+// this will jump over any tag in the reverse direction, not just supported ones.
+	const char* const tags[6] = {"<i>", "<b>", "</i>", "</b>", "<br>", "</br>"};
+	int tag_count = 6;
+
+	String detected_tag = "";
+	int detected_taglen = 0;
+	
+	if (s.charAt(*pos) == '>') { // if on a closing bracket
+		DEBUG_PRT.printf("\nfound > at pos=%d\n", *pos);
+
+		int i = 0;
+		String tag = "";
+		bool bFound = false;
+		int lastpos = *pos;
+		
+		while (i < tag_count && !bFound) {
+			tag = String(tags[i]);
+			DEBUG_PRT.printf("Looking for tag %s with length %d\n...", tag.c_str(), tag.length());
+			lastpos = s.lastIndexOf("<", *pos);
+						
+			detected_tag = s.substring(lastpos, *pos + 1);
+			detected_taglen = detected_tag.length();
+
+			DEBUG_PRT.printf("s.lastIndexOf returned %d, *pos - lastpos = %d, substr is [%s], detected_tag=%s, detected_taglen=%d \n", lastpos, *pos - lastpos, s.substring(lastpos, *pos + 1).c_str(), detected_tag.c_str(), detected_taglen);
+			
+			if (detected_taglen == tag.length() && tag == detected_tag) {
+				DEBUG_PRT.printf("found tag before = %s\n", tag.c_str());
+				bFound = true;
+			}
+			i++;
+		}
+
+		if (bFound) {
+			DEBUG_PRT.printf("lastpos = %d, *pos = %d\n", lastpos, *pos);
+			*pos -= detected_taglen;// skip back to the character just before the tag.
+			*skipped_count += detected_taglen; // skipped_count is not zeroed, so it can keep a running total, if more than one tag is found on subsequent calls
+			return true;	// *pos will be set to -1 if the tag is at the very start of the string.
+		}
+	}
+	return false;
+}
+
+
+/// !!! This function will have a crash bug - if the width of the string in pixels (before a breaking mark occurs) exceeds the full width of the screen!!!
+/// If it is fixed by allowing such strings to wrap without a breaking space, then there will be the problem of rtl strings (in ltr text) or ltr strings (in rtl text)
+/// which will need to be reversed for the purpose of calculating the width of the string before the wrap and then after, so that they wrap properly (so the broken
+/// bits of the reversed string are in the right order, on the right lines.
+/// This problem should only occur if very large fonts are used. To be fixed!
+
+// GetString for disk font
+void Bidi::GetString(String s,
+					 String* colormap,
+					 int* startstrpos, 
+					 int* endstrpos, 
+					 int* textwidth, 
+					 DiskFont& diskfont, 
+					 bool* bEmphasisOn, // this variable stores the emphasis state, bold/italic (which will be shown in red text). It will remain unchanged if no emphasis tag <i>, </i>, <b>, </b> is found in the text
+					 bool* bLineBreak,	 // this variable is set when either a <br> or <br/> tag is encountered, to tell the caller to skip a line before resuming text output
+					 bool* bRTL,		 // this variable allows the state of the text block just scanned, right-to-left or left-to-right to be returned 
+					 bool* bDirectionChanged, // this variable shows when the reading direction at the end of the text block just scanned has changed direction
+					 bool* bNewLine,
+					 int fbwidth, 
+					 int xpos, 
+					 bool wrap_text) 
+{
+	int pos = *startstrpos; // pos stores the postion in the string of the utf8 character currently being scanned
+	
+	int lastwordendstrpos = *startstrpos; // this variable stores the position of the last space (text word boundary) found 
+	int lastwordendxwidth = 0; // this variable stores the width of the scanned string in pixels up to the last text word boundary 
+	
+	int utf8CharCount = 0;
+	int utf8CharCountAtLastWordBoundary = 0;
+	
+	//int maxwidth = fbwidth - xpos;
+	
+	//int currwidth = 0;
+	double dcurrwidth = 0.0;
+	double dmaxwidth = (double)(fbwidth - xpos);
+
+	*bNewLine = false;
+	
+	// check if an emphasis tag is present in the string starting at pos 
+	if (ExpectEmphasisTag(s, startstrpos, bEmphasisOn, bLineBreak)) { // if so, skip the tag by changing the _start_ pos of the string to the first character after 
+		DEBUG_PRT.println(F("found tag"));
+
+		*endstrpos = *startstrpos; // the tag, and set the end pos of the scanned region to be the as the new start position (after the tag!).
+		*textwidth = 0;			   // the textwidth of the scanned text must be 0, since no more text has been scanned, and the tag is skipped.
+								   // The emphasis state will be changed or left unchanged by the call to ExpectEmphasisTag.
+		
+		if (*bLineBreak) {	// 07-12-2018 don't return if the colour is changed, only if there is a <br> tag (linebreak)
+			return;
+		}
+	}
+	
+	// scan string s up to the point where either 
+	// i)   the string index pos reaches the end of the string
+	// ii)  the width of the string in pixels exceeds the remaining space on the line
+	// iii) an opening or closing emphasis tag <i>, </i>, <b>, or </b> is found
+	// iv)  the string changes from left to right to right to left reading, or vice versa
+	
+	
+	String ch = utf8CharAt(s, pos); // get character
+	
+	bool bLookingForRightToLeft = *bRTL; //IsRightToLeftChar(ch); // inherit rtl or ltr reading direction from previous call, unless previous call showed that the direction changed	
+	
+	if (*bDirectionChanged) {
+		bLookingForRightToLeft = IsRightToLeftChar(ch);
+		*bRTL = bLookingForRightToLeft;
+		*bDirectionChanged = false;
+	}	
+	
+	bool bCurrCharRightToLeft = bLookingForRightToLeft;
+
+	bool bEmphasisTagFound = false;
+	
+	// now determine the length of the right to left or left to right string from the start character ch found at position pos
+	while (pos < s.length() && 								// keep doing the following while: not at end of string
+		  (dcurrwidth < dmaxwidth || !wrap_text) && 		// and the width of the string in pixels doesn't exceed the remaining space, (or if text is not being wrapped)
+		  !bEmphasisTagFound && 							// and an emphasis tag has not been fount
+		  bCurrCharRightToLeft == bLookingForRightToLeft) 	// and the reading direction hasn't changed
+	{				
+		if (ExpectEmphasisTag(s, &pos, bEmphasisOn, bLineBreak)) { // if so, skip the tag by changing the _start_ pos of the string to the first character after 
+			DEBUG_PRT.println(F("found tag-"));			
+			if (*bLineBreak) {	// 07-12-2018 don't return if the colour is changed, only if there is a <br> tag (linebreak)
+				DEBUG_PRT.println(F("tag is linebreak"));			
+				continue;
+			}
+		}
+
+		//bEmphasisTagFound = ExpectEmphasisTag(s, pos); // stop when an emphasis or line break tag is found, and break out of the while loop without changing pos
+		//if (bEmphasisTagFound) {
+		//	DEBUG_PRT.println(F("found tag-"));
+		//	lastwordendstrpos = pos; // save this position as if it is a word boundary
+		//	lastwordendxwidth = (int)dcurrwidth; // and save the width in pixels of the string scanned up to position pos
+		//	continue; // The tag will be dealt with on the next call to this function.
+		//}
+
+		ch = utf8CharAt(s, pos); // get next character
+		utf8CharCount++;
+			
+		if (ch == " " || ch == ".") { // space char is special case, inherits the reading direction of the character preceding it. Also period (.), which sometimes (it appears) is used in RTL text
+			lastwordendstrpos = pos; // save this position as it is a word boundary
+			lastwordendxwidth = (int)dcurrwidth; // and save the width in pixels of the string scanned up to position pos
+			//DEBUG_PRT.printf("*");
+			utf8CharCountAtLastWordBoundary = utf8CharCount;
+		} 
+		else {
+			bCurrCharRightToLeft = IsRightToLeftChar(ch);
+			//DEBUG_PRT.printf("%s", bCurrCharRightToLeft ? "<" : ">");
+		}		
+
+		if (ch == " " || ch == "." || pos + ch.length() >= s.length()) { // reduce testing by repeating this test, with the other boundary condition (check for end of string), in which case save the character count
+			utf8CharCountAtLastWordBoundary = utf8CharCount;	// as coded, the colormap may be one character longer than the number of utf8 characters in the processed substring. May be improved later!
+		} 
+
+		
+		DEBUG_PRT.print(bCurrCharRightToLeft ? F("<") : F(">"));
+		if (bCurrCharRightToLeft != bLookingForRightToLeft) {
+			*bDirectionChanged = true; //report that the direction of the next block to be scanned (on the next call) will be reversed
+			continue; // don't bump string index pos if the reading direction of the text has just changed, so that the first character of the reversed text is not skipped
+		}
+		
+		DEBUG_PRT.printf("%s", ch.c_str());		
+		//currwidth += diskfont.GetTextWidth(ch);
+		
+		dcurrwidth += diskfont.GetTextWidthA(ch);
+		*colormap += *bEmphasisOn ? "R" : "B";		// 07-12-2018 save colour for this character
+		
+		pos += ch.length();
+	}
+
+	//if (bEmphasisTagFound) DEBUG_PRT.printf("Emphasis tag found\n");
+	//if (pos >= s.length()) DEBUG_PRT.printf("pos >= s.length()\n");
+	//if (currwidth >= maxwidth) DEBUG_PRT.printf("currwidth >= maxwidth\n");
+	//if (bCurrCharRightToLeft != bLookingForRightToLeft) DEBUG_PRT.printf("bCurrCharRightToLeft != bLookingForRightToLeft\n");
+	
+	if (wrap_text) {
+		if (pos >= s.length() || bCurrCharRightToLeft != bLookingForRightToLeft) {
+			lastwordendstrpos = pos; // save this position as it is a word boundary
+			lastwordendxwidth = (int)dcurrwidth; // and save the width in pixels of the string scanned up to position pos		
+		}
+		
+		*endstrpos = lastwordendstrpos;	// make the end pos the index of the last character of the last whole word scanned that fitted on the line
+		*textwidth = lastwordendxwidth;	// make the width of the text to be rendered the width of the whole line up to and including the last whole word scanned which fitted on the line
+	}
+	else {
+		*endstrpos = pos;	// make the end pos the index of the last character of the last whole word scanned that fitted on the line
+		*textwidth = (int)dcurrwidth;	// make the width of the text to be rendered the width of the whole line up to and including the last whole word scanned which fitted on the line		
+	}
+
+	if (dcurrwidth >= dmaxwidth) { // if the next word after lastwordendstrpos overflowed the line, tell the caller to generate a cr/newline (after rendering the text between
+		DEBUG_PRT.printf("GetString() Newline: dcurrwidth=%d dmaxwidth=%d\n", (int)dcurrwidth, (int)dmaxwidth);
+		*bNewLine = true;		 // *startstrpos and *endstrpos).
+		utf8CharCountAtLastWordBoundary--; // text has overflowed - one more character has been processed than will be displayed, so reduce the count (used for 
+										   // trimming the colormap string to the size of the processed string)
+	}
+
+	*colormap = colormap->substring(0, utf8CharCountAtLastWordBoundary);
+
+	DEBUG_PRT.println();
+}
+
+String Bidi::strEllipsis = "";
+
+
+void Bidi::SetEllipsisText(String ellipsis_text) {
+	Bidi::strEllipsis = ellipsis_text;
+	DEBUG_PRT.print(F("Bidi::Ellipsis text set to "));
+	DEBUG_PRT.println(Bidi::strEllipsis);
+}
+
+String Bidi::StripTags(String text) {
+	text.replace("<b>", "");
+	text.replace("</b>", "");
+	text.replace("<i>", "");
+	text.replace("</i>", "");
+	text.replace("<br>", "");
+	text.replace("<br/>", "");
+
+	text.replace("<B>", "");
+	text.replace("</B>", "");
+	text.replace("<I>", "");
+	text.replace("</I>", "");
+	text.replace("<BR>", "");
+	text.replace("<BR/>", "");	
+	
+	return text;
+}
+
+// This function checks if the next word is printable (ie, not html), and if so, if it is wider than a whole screen (such words will be wrapped without a
+// breaking space). Returns true if an overflowing word was found and changed.
+
+// I'm not going any further with this now. It renders emphasised text (red) incorrectly in edge cases, where embedded strings with reverse reading order get
+// transposed so that they render intelligibly. The position of the text is correct, but when the text is longer than the width of the display, and contains tags
+// which get transposed along with the text the text may be emphasised incorrectly, though the text position is correct.
+
+bool Bidi::FixNextWordWiderThanDisplay(String &s, 
+									   String& colormap, 
+									   String& colormapforfragment, 
+									   bool bEmphasisOn, 
+									   bool& bEmphasisOnAfterFragment, 
+									   int startstrpos, 
+									   int fbwidth, 
+									   int xpos, 
+									   bool render_right_to_left, 
+									   DiskFont& diskfont)
+{
+	if (ExpectEmphasisTag(s, startstrpos)) return false;	// return if it's an html tag
+	
+	while (ExpectStr(s, &startstrpos, " ")); // skip over any leading spaces
+	
+	if (startstrpos == s.length()) return false; // return if got to the end of the string without finding the beginning of a new word
+	
+	int endstrpos = s.indexOf(" ", startstrpos + 1); // find the first space character following the start of the word just found
+	
+	if (endstrpos == -1) endstrpos = s.length();
+
+	DEBUG_PRT.printf("startstrpos = %d, endstrpos = %d\n", startstrpos, endstrpos);
+		
+	String word = s.substring(startstrpos, endstrpos); // get the next word up to the space char
+	if (word.length() == 0) {
+		DEBUG_PRT.println(F("word len is 0"));
+		return false;
+	}
+	
+	DEBUG_PRT.print(F("word is: ["));
+	DEBUG_PRT.print(word);
+	DEBUG_PRT.print(F("] "));
+
+	bEmphasisOnAfterFragment = bEmphasisOn; // bEmphasisOnAfterFragment will be used when an oversized word is processed, shows whether at end of processed fragment, emphasis is still on (ie, no closing </b> or </i> tag has been encountered)
+	colormapforfragment = "";
+	
+	if (colormap == "") {
+		DEBUG_PRT.println("colormap is empty");
+		getColorMap(word, bEmphasisOnAfterFragment, colormap); // only do this once for the whole string. The generated colourmap will be reused on subsequent calls
+	}
+	
+	int textwidthpx = diskfont.GetTextWidth(word);
+	DEBUG_PRT.print(F("word textwidth (px) is: ["));
+	DEBUG_PRT.print(String(textwidthpx));
+	DEBUG_PRT.print(F("] "));
+	
+	bool bRTL = IsRightToLeftChar(utf8CharAt(word, 0)); // check if the next word starts with an RTL char. Will stop processing also if the reading direction changes.
+
+	double dwidth_remaining = (double)(fbwidth - xpos);
+	DEBUG_PRT.print(F("dwidth_remaining (px) is: ["));
+	DEBUG_PRT.print(String((int)dwidth_remaining));
+	DEBUG_PRT.println(F("]"));
+	
+	bool bStringModified = false;
+	
+	if (textwidthpx > fbwidth) {
+		DEBUG_PRT.println(F("Bidi::IsNextWordWiderThanDisplay() word is wider than display!"));
+		if ((render_right_to_left && !bRTL) || (!render_right_to_left && bRTL)) { // case where string exceeding screen width is opposite reading direction
+			DEBUG_PRT.println(F("Bidi::IsNextWordWiderThanDisplay() word is reverse reading order."));
+			// in this case, the last part of the string must be rendered on the upper line, and the first part on the lower line!
+			// Easiest thing to do here is calculate how much of the end of the string should be rendered on the upper line, and insert a space after that point
+			int utf8strlen = Utf8CharCount(word);
+			DEBUG_PRT.printf("utf8strlen=%d\n", utf8strlen);
+			String utf8char = "";
+			double dcurrwidth = 0.0;
+			int substrwidth = 0;
+			int lastsubstrwidth = 0;
+
+			int i = utf8strlen - 1;
+			bool bDone = false;
+			int charsprocessed = 0;
+			
+			while (i >= 0 && !bDone) {
+				DEBUG_PRT.printf("Before: i=%d\n", i);
+				int skipped_count = 0;
+				while(ExpectEmphasisTagBefore(word, &i, &skipped_count)); // skip any html tags (reverse direction)
+				
+				DEBUG_PRT.printf("After: i=%d, skipped_count=%d\n", i, skipped_count);
+				utf8char = GetUtf8CharByIndex(word, i);
+				
+				lastsubstrwidth = substrwidth;
+				substrwidth += utf8char.length() + skipped_count; // add length of any skipped tags (taglen)
+				
+				dcurrwidth += diskfont.GetTextWidthA(utf8char);
+				DEBUG_PRT.printf("%s %d:", utf8char.c_str(), charsprocessed);
+				if (dcurrwidth >= dwidth_remaining)  {
+					if (charsprocessed > 0) {
+						int wordlength = word.length();
+						String word_processed = word.substring(wordlength - lastsubstrwidth, wordlength) + " " + word.substring(0, wordlength - lastsubstrwidth);
+						String newstring = s.substring(0, startstrpos) + word_processed + s.substring(startstrpos + wordlength); // () *prepend* the end of the reversed string that has been processed!?
+						s = newstring;
+						
+						word = word.substring(wordlength - lastsubstrwidth, wordlength); // debugging
+						colormapforfragment = colormap.substring(colormap.length() - charsprocessed); // get the colourmap fragment from the end of the colourmap string
+						colormap = colormap.substring(0, charsprocessed);			// shorten the colourmap by the same amount, removed from the back of the string
+						
+						bStringModified = true;
+					}
+					bDone = true;
+				}
+				else if (IsRightToLeftChar(utf8char) != bRTL) {
+					DEBUG_PRT.println(F("Bidi::IsNextWordWiderThanDisplay() reading direction changed"));
+					bDone = true; // stop if the reading direction changes
+				}
+				charsprocessed++;
+				i--;
+			}
+		}
+		else {
+			DEBUG_PRT.println(F("Bidi::IsNextWordWiderThanDisplay() word is current reading order."));
+			int utf8strlen = Utf8CharCount(word);
+			String utf8char = "";
+			double dcurrwidth = 0.0;
+			int substrwidth = 0;
+			int lastsubstrwidth = 0;
+			
+			int i = 0;
+			bool bDone = false;
+			int charsprocessed = 0;
+			
+			while (i < utf8strlen && !bDone) {
+				while(ExpectEmphasisTag(word, &i)); // skip any tags
+				utf8char = GetUtf8CharByIndex(word, i);
+				lastsubstrwidth = substrwidth;
+				substrwidth += utf8char.length();
+				
+				dcurrwidth += diskfont.GetTextWidthA(utf8char);
+
+				if (dcurrwidth >= dwidth_remaining) {
+					if (i > 0) { // if have processed at least one character
+						String newstring = s.substring(0, startstrpos + lastsubstrwidth) + " " + s.substring(startstrpos + lastsubstrwidth);
+						s = newstring;
+
+						word = s.substring(startstrpos, startstrpos + lastsubstrwidth); // debugging
+						colormapforfragment = colormap.substring(0, charsprocessed); // get the colourmap fragment from the start of the colourmap string
+						colormap = colormap.substring(charsprocessed); // shorten the colourmap by the number of characters processed, removed from the front
+
+						bStringModified = true;
+					}
+					bDone = true;
+				}
+				else if (IsRightToLeftChar(utf8char) != bRTL) {
+					DEBUG_PRT.println(F("Bidi::IsNextWordWiderThanDisplay() reading direction changed"));
+					bDone = true; // stop if the reading direction changes
+				}
+
+				charsprocessed++;
+				i++;
+			}			
+		}
+		
+		if (bStringModified) {
+			word = StripTags(word);
+			DEBUG_PRT.printf("\nBidi::IsNextWordWiderThanDisplay(): %s\n", word.c_str());
+			DEBUG_PRT.printf("Bidi::IsNextWordWiderThanDisplay(): %s\n", colormapforfragment.c_str());
+		}
+		
+		return bStringModified;
+	}
+
+	return false;
+}
+
+void Bidi::getColorMap(String word, bool& bEmphasisOn, String& colormap) {
+	int pos = 0;
+	int len = word.length();
+	bool bLineBreak = false;
+	colormap = "";
+	
+	DEBUG_PRT.printf("\ngetColorMap() word is [%s]\n", word.c_str());
+	
+	while(pos < len) {
+		ExpectEmphasisTag(word, &pos, &bEmphasisOn, &bLineBreak);
+		colormap += bEmphasisOn ? "R" : "B";
+		pos++;
+	}
+	
+	DEBUG_PRT.printf("getColorMap() cmap is [%s]\n", colormap.c_str());
+}
+
+
+// render bidi text using disk font
+bool Bidi::RenderText(String s, 
+				      int* xpos, int* ypos, 
+					  TextBuffer& tb, 
+					  DiskFont& diskfont, 
+					  bool* bEmphasisOn, 
+					  int fbwidth, int fbheight, 
+					  bool render_right_to_left,
+					  bool wrap_text)
+{
+	//if (diskfont.available == false) return true; // if no diskfont is available, return true to stop caller from trying to output more text (is used to indicate screen full)
+	
+	bool bNewLine = false;
+	int startstrpos = 0;
+	int endstrpos = 0;
+	int textwidth = 0;
+	bool bLineBreak = false;
+
+	String alshapedtext = "";
+	int level = ArabicLigaturizer::ar_nothing; //ArabicLigaturizer::ar_composedtashkeel | ArabicLigaturizer::ar_lig | ArabicLigaturizer::DIGITS_EN2AN;
+	ArabicLigaturizer::Shape(s, alshapedtext, level);
+	s = alshapedtext;
+	
+	bool bRTL = IsRightToLeftChar(utf8CharAt(s, 0)); // set initial state for RTL flag
+	bool bRTLrender = bRTL; // bRTL must persist since it is modified and used in GetString. Hence a copy is used for rendering, inverted in value if the rendering direction is RTL 
+							// (bRTLrender selects whether the text fragment being drawn is to be embedded reversed, eg. numbers in Arabic text).
+	bool bDirectionChanged = true; // at the start of the string, want to force GetString to check which direction the text is reading, otherwise inherit it from the preceding text
+	
+	int font_ascent = (int)diskfont._FontHeader.ascent;
+	
+	bool bLastLine = false;
+	int currfbwidth = fbwidth;
+	int ellipsiswidth = (int)diskfont.GetTextWidthA(Bidi::strEllipsis);
+	bool bInsertEllipsis = false;
+	bool bOverflowWordWrapped = false;
+	int last_xpos = 0;
+	int last_ypos = 0;
+	int curr_xpos = 0;
+	int curr_ypos = 0;
+
+	String colormap_outsizedwords = "";
+	String colormap_outsizedwords_fragment = "";
+	bool bEmphasisOnAfterFragment = false;
+	
+	while ((*ypos + font_ascent) < fbheight && endstrpos < s.length()) {
+		bLastLine = (wrap_text && (*ypos + font_ascent < fbheight && *ypos + (font_ascent * 2) >= fbheight)); //only worry about last line if wrapping text
+		if (bLastLine) {
+			DEBUG_PRT.println(F("bLastLine is true"));
+			currfbwidth = fbwidth - ellipsiswidth;
+		} 
+		else {
+			DEBUG_PRT.println(F("bLastLine is false"));
+			currfbwidth = fbwidth;
+		}
+	
+		bLineBreak = false;
+
+		// Fix case where string exceeds the whole screen width. If the next string is opposite reading 
+		// direction, the *last* part of the string must be rendered on the upper line, and the first part on the lower line!
+		// Easiest thing to do here is calculate how much of the end of the string should be rendered on the upper line, and insert a space after that point
+
+		DEBUG_PRT.printf("FixNextWordWiderThanDisplay() /xpos=%d ypos=%d/\ncolormap_outsizedwords is [%s]\n", *xpos, *ypos, colormap_outsizedwords);
+		bOverflowWordWrapped = FixNextWordWiderThanDisplay(s, 
+														   colormap_outsizedwords, 
+														   colormap_outsizedwords_fragment, 
+														   *bEmphasisOn, 
+														   bEmphasisOnAfterFragment, 
+														   startstrpos, 
+														   fbwidth, 
+														   last_xpos + textwidth, 
+														   render_right_to_left, 
+														   diskfont);
+														   
+		DEBUG_PRT.printf("bOverflowWordWrapped = %s\n", bOverflowWordWrapped ? "true" : "false");
+		
+		if (bOverflowWordWrapped && bNewLine) { // this will be from the *last* call to GetString. If it is set, need to restore previous xpos, ypos cursor position, since the next word is a fragment that has had a space inserted to stop it overflowing the line
+			DEBUG_PRT.println("Overflow word was fixed/wrapped on this iteration and newline occurred on last iteration, saving newline position of cursor and restoring cursor to previous line position");
+			DEBUG_PRT.printf("[xpos=%d ypos=%d] -> ", *xpos, *ypos);
+			
+			//curr_ypos = *ypos;
+			//curr_xpos = *xpos;
+			
+			*xpos = last_xpos + textwidth;
+			*ypos = last_ypos;
+			
+			bNewLine = false; // suppress newline since cursor has been restored to previous line/cursor postion
+			
+			DEBUG_PRT.printf("[last_xpos->xpos=%d last_ypos->ypos=%d]\n", *xpos, *ypos);
+
+		}
+		//*ypos = curr_ypos;
+		//*xpos = curr_xpos;
+
+		//while (ExpectStr(s, &startstrpos, " ")) {	// skip over any leading spaces
+		//	startstrpos++;
+		//}
+		
+		DEBUG_PRT.println("String s is [" + s + "]");
+
+		if(bOverflowWordWrapped) {
+			ExpectStr(s, &startstrpos, " "); // skip over the leading space added by FixNextWordWiderThanDisplay()
+		} else {
+			colormap_outsizedwords = "";
+			colormap_outsizedwords_fragment = "";
+		}
+		
+		String colormap = "";
+
+		GetString(s, &colormap, &startstrpos, &endstrpos, &textwidth, diskfont, 
+				  bEmphasisOn, &bLineBreak, &bRTL, &bDirectionChanged, 
+				  &bNewLine, currfbwidth, *xpos, wrap_text);
+				  
+		DEBUG_PRT.printf("bRTL = %s\n", bRTL ? "<-" : "->");
+		DEBUG_PRT.printf("xpos=%d, s.length=%d, startstrpos=%d, endstrpos=%d, textwidth=%d\n", *xpos, s.length(), startstrpos, endstrpos, textwidth);
+
+		last_xpos = *xpos;
+		last_ypos = *ypos;
+		
+		if (textwidth > 0 && bLastLine && bNewLine && diskfont.GetTextWidthA(s, ellipsiswidth) > fbwidth - *xpos) { // ellipsiswidth is limit to GetTextWidthA, so it stops processing when the calculated string width is greater than ellipsiswidth
+			//if *some text was processed (ie, not html tags) and;
+			//	 *this is the last line and;
+			//	 *the line overflowed the width of the screen minus the width of the ellipsis and;
+			//   *and *the text remaining to be printed would overflow the width of the screen were the ellipsis not printed*
+			//		then need to insert the ellipsis.
+			bInsertEllipsis = true;
+		}
+		
+		if (textwidth > 0) {
+			bRTLrender = bRTL;
+			
+			if (render_right_to_left) {
+				bRTLrender = !bRTLrender;
+			} 
+			
+			uint16_t color = *bEmphasisOn ? GxEPD_RED : GxEPD_BLACK;			
+			
+			if(bOverflowWordWrapped) {
+				colormap = colormap_outsizedwords_fragment;	// if the word was an outsize word, use the colourmap the call to FixNextWordWiderThanDisplay() generated
+				*bEmphasisOn = bEmphasisOnAfterFragment;	// the fragment of an outsize string has its own colourmap, and bEmphasisOnAfterFragment stores the emphasis state after the string
+			}
+
+			DEBUG_PRT.printf("-\nAdding: [%s]\n", StripTags(s.substring(startstrpos, endstrpos)).c_str());
+			DEBUG_PRT.printf("        [%s]\n-\n", colormap.c_str());
+			
+			tb.add(*xpos, *ypos, StripTags(s.substring(startstrpos, endstrpos)), colormap, render_right_to_left, bRTLrender, diskfont);
+		
+			*xpos += textwidth;
+
+			if (bInsertEllipsis && Bidi::strEllipsis.length() > 0) {
+				// insert the ellipsis at the current xpos, ypos
+				tb.add(*xpos, *ypos, Bidi::strEllipsis, GxEPD_BLACK, render_right_to_left, bRTLrender, diskfont);		
+				
+				*xpos += ellipsiswidth;
+			}
+		}
+
+		if (bLineBreak) {
+			if (wrap_text) {
+				DEBUG_PRT.println("[linebreak]");
+				*ypos += diskfont._FontHeader.charheight * 2;
+				*xpos = 0;
+			}
+			else {
+				return true; // overflowed line
+			}
+		}
+
+		if (bNewLine) {
+			if (wrap_text) {
+				DEBUG_PRT.println("[newline]");
+
+				//last_xpos = *xpos;
+				//last_ypos = *ypos;
+
+				//if (bOverflowWordWrapped) { // this will be from the *last* call to GetString. If it is set, need to restore previous xpos, ypos cursor position, since the next word is a fragment that has had a space inserted to stop it overflowing the line
+				//	DEBUG_PRT.println("overflow word wrapped, restoring curr pos");
+				//	*ypos = curr_ypos;
+				//	*xpos = curr_xpos;
+				//}		
+				//else {
+					//last_xpos = *xpos;
+					//last_ypos = *ypos;
+					*ypos += diskfont._FontHeader.charheight;
+					*xpos = 0;
+				//}
+			}
+			else {
+				return true; // overflowed line
+			}
+		}
+
+		startstrpos = endstrpos;
+		
+		DEBUG_PRT.printf("=\n\n");
+	}
+	
+	if (*ypos >= fbheight) return true; // will return true if the text overflows the screen
+	
+	return false;						// otherwise will return false if there is more space
+
+}
+
