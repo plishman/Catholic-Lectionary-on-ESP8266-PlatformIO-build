@@ -177,6 +177,22 @@ String epaper_messagetext = "";
 uint16_t epaper_messagetext_color = GxEPD_BLACK;
 int displayPage = 0;
 
+void runEpaperMaintenanceCycle(unsigned long duration_ms = 60000UL) {
+  DEBUG_PRT.println(F("Running e-paper maintenance refresh cycle"));
+  ePaper.init();
+
+  unsigned long start = millis();
+  uint16_t pass_count = 0;
+  while ((millis() - start) < duration_ms) {
+    wdt_reset();
+    ePaper.eraseDisplay(false);
+    pass_count++;
+    yield();
+  }
+
+  DEBUG_PRT.printf("E-paper maintenance complete (%u pass(es))\n", pass_count);
+}
+
 void updateDisplay(DISPLAY_UPDATE_TYPE d, int8_t lut_mode) {
 	updateDisplay(d, "", GxEPD_BLACK, lut_mode);
 }
@@ -1065,6 +1081,11 @@ void loop(void) {
     
     tmElements_t ts;
     breakTime(date, ts);
+
+  	int8_t wday = (int8_t)((weekday(date) + 6) % 7); // Sunday=0 ... Saturday=6
+  	if (ts.Hour == 0 && wday == 2) { // tuesday at midnight is a good time to do maintenance tasks, since the display will be off at that time, so won't cause extra power consumption, and it's unlikely to miss any readings by doing maintenance at that time
+  		runEpaperMaintenanceCycle();
+  	}
   
     //while (!network.get_ntp_time(&date)) {
     //  Serial.print(".");
@@ -2520,11 +2541,17 @@ void LatinMassPropers(time64_t& date,
 		td.FileDir_Deferred = String(transfer.deferredfeastfilename);
 		td.DeferredImageFilename = String(transfer.deferredfeastimagefilename);
 
-		if (transfer.lectionarynumber != RomanTransfers::GetLectionaryVersionNumber(lect)) {
+    if (transfer.lectionarynumber == RomanTransfers::GetLectionaryVersionNumber(lect)) {
 			bhavedeferredfeast = deferred.open(td.FileDir_Deferred, fileroot);  // 2 file buffers - now we have 8 open (9 if using logging)
 		}
 		else {
-			DEBUG_PRT.println(F("Deferred feast does not correspond to presently selected lectionary (settings changed by user?)"));
+			// The stored transfer belongs to a different lectionary version — close it so it cannot
+			// reappear on the same weekday in a future week after the user switches back.
+			if (!RomanTransfers::CloseTransfer(transfer)) {
+				DEBUG_PRT.println(F("LatinMassPropers() warning: could not close transfer with mismatched lectionary"));
+			}
+			bhavedeferredfeast = false;
+			DEBUG_PRT.println(F("Deferred feast does not correspond to presently selected lectionary (settings changed by user?) - transfer closed"));
 		}
 	}
 
