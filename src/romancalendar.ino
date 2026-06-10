@@ -144,6 +144,7 @@ enum DISPLAY_UPDATE_TYPE {
 // are necessary to allow default values to be set for the functions
 void updateDisplay(DISPLAY_UPDATE_TYPE d, int8_t lut_mode = LUT_MODE_1BPP);
 void updateDisplay(DISPLAY_UPDATE_TYPE d, String messagetext, uint16_t messagecolor, int8_t lut_mode = LUT_MODE_1BPP);
+void epaperMaintenanceUpdate();
 
 //void updateDisplay(DISPLAY_UPDATE_TYPE d);
 //void updateDisplay(DISPLAY_UPDATE_TYPE d, String messagetext, uint16_t messagecolor);
@@ -176,21 +177,46 @@ EPD_DISPLAY_IMAGE* epd_image = NULL;
 String epaper_messagetext = "";
 uint16_t epaper_messagetext_color = GxEPD_BLACK;
 int displayPage = 0;
+uint16_t epaper_maintenance_color = GxEPD_WHITE;
 
-void runEpaperMaintenanceCycle(unsigned long duration_ms = 60000UL) {
+void runEpaperMaintenanceStep(uint16_t color) {
+  epaper_maintenance_color = color;
+  ePaper.drawPaged(epaperMaintenanceUpdate);
+}
+
+void epaperMaintenanceUpdate() {
+  wdt_reset();
+  ePaper.fillScreen(epaper_maintenance_color);
+}
+
+void runEpaperMaintenanceCycle(unsigned long duration_ms = 2 * 60000UL) {
   DEBUG_PRT.println(F("Running e-paper maintenance refresh cycle"));
   ePaper.init();
 
   unsigned long start = millis();
-  uint16_t pass_count = 0;
+  uint16_t sequence_count = 0;
   while ((millis() - start) < duration_ms) {
+    // One sequence drives both black and red pigments through full travel.
     wdt_reset();
-    ePaper.eraseDisplay(false);
-    pass_count++;
+    runEpaperMaintenanceStep(GxEPD_WHITE);
+
+    wdt_reset();
+    runEpaperMaintenanceStep(GxEPD_BLACK);
+
+    wdt_reset();
+    runEpaperMaintenanceStep(GxEPD_WHITE);
+
+    wdt_reset();
+    runEpaperMaintenanceStep(GxEPD_RED);
+
+    wdt_reset();
+    runEpaperMaintenanceStep(GxEPD_WHITE);
+
+    sequence_count++;
     yield();
   }
 
-  DEBUG_PRT.printf("E-paper maintenance complete (%u pass(es))\n", pass_count);
+  DEBUG_PRT.printf("E-paper maintenance complete (%u sequence(s))\n", sequence_count);
 }
 
 void updateDisplay(DISPLAY_UPDATE_TYPE d, int8_t lut_mode) {
@@ -1082,8 +1108,8 @@ void loop(void) {
     tmElements_t ts;
     breakTime(date, ts);
 
-  	int8_t wday = (int8_t)((weekday(date) + 6) % 7); // Sunday=0 ... Saturday=6
-  	if (ts.Hour == 0 && wday == 2) { // tuesday at midnight is a good time to do maintenance tasks, since the display will be off at that time, so won't cause extra power consumption, and it's unlikely to miss any readings by doing maintenance at that time
+    int8_t wday = (int8_t)((weekday(date) + 6) % 7); // Sunday=0 ... Saturday=6
+    if (ts.Hour == 0 && wday == 1) { // weekly depolarization pass at midnight on Mondays
   		runEpaperMaintenanceCycle();
   	}
   
